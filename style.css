@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #2c3e50;
+    font-family: Arial, sans-serif;
+}
+
+.login-box {
+    width: 320px;
+    padding: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #34495e;
+    text-align: center;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.textbox {
+    margin-bottom: 15px;
+}
+
+.textbox input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #1abc9c;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.textbox input:focus {
+    border-bottom: 2px solid #16a085;
+}
+
+/* ✅ Beautiful themed select box */
+.select-role {
+    width: 100%;
+    padding: 10px;
+    background: #1abc9c;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    transition: 0.3s;
+}
+
+.select-role:hover {
+    background: #16a085;
+}
+
+.select-role:focus {
+    box-shadow: 0 0 5px rgba(26, 188, 156, 0.8);
+}
+
+/* Optional custom dropdown arrow */
+.select-role {
+    background-image: linear-gradient(45deg, transparent 50%, #fff 50%), 
+                      linear-gradient(135deg, #fff 50%, transparent 50%);
+    background-position: calc(100% - 20px) calc(1em + 2px), calc(100% - 15px) calc(1em + 2px);
+    background-size: 5px 5px, 5px 5px;
+    background-repeat: no-repeat;
+}
+
+/* Login button */
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #1abc9c;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a085;
+}
